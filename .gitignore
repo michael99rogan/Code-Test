@@ -1,0 +1,24 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Test results
+TestResults/
+*.trx
+
+# Local configuration
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+.fake
